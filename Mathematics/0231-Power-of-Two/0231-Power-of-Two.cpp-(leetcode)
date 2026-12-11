@@ -1,0 +1,14 @@
+class Solution {
+public:
+    bool isPowerOfTwo(int n) {
+        if(n <= 0) return false;
+        int a = 1;
+        if(a == n) return true;
+        for(int i = 1; i <= 30 && a <= n; i++) {
+            a *= 2;
+            if(a == n) return true;
+
+        }
+        return false;
+    } 
+};
