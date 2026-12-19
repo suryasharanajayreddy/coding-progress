@@ -2,11 +2,12 @@
 
 ## 📊 Progress
 
-**Total Solved: 5**
+**Total Solved: 6**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 3 |
+| Hash-Table | 1 |
 | Mathematics | 2 |
 
 ## Array
@@ -19,6 +20,11 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220035%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Search Insert Position](https://leetcode.com/problems/search-insert-position/)
+
+## Hash-Table
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220387%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
+- [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/)
 
 ## Mathematics
 
