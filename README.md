@@ -2,14 +2,17 @@
 
 ## 📊 Progress
 
-**Total Solved: 2**
+**Total Solved: 3**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 1 |
+| Array | 2 |
 | Mathematics | 1 |
 
 ## Array
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221961%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220035%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Search Insert Position](https://leetcode.com/problems/search-insert-position/)
