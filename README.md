@@ -2,12 +2,12 @@
 
 ## 📊 Progress
 
-**Total Solved: 7**
+**Total Solved: 8**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 3 |
-| Hash-Table | 2 |
+| Hash-Table | 3 |
 | Mathematics | 2 |
 
 ## Array
@@ -25,6 +25,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220387%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223545%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
+- [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220383%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Ransom Note](https://leetcode.com/problems/ransom-note/)
