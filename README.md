@@ -2,13 +2,13 @@
 
 ## 📊 Progress
 
-**Total Solved: 9**
+**Total Solved: 10**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 4 |
 | Hash-Table | 3 |
-| Mathematics | 2 |
+| Mathematics | 3 |
 
 ## Array
 
@@ -36,6 +36,9 @@
 - [Ransom Note](https://leetcode.com/problems/ransom-note/)
 
 ## Mathematics
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220507%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Perfect Number](https://leetcode.com/problems/perfect-number/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220231%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Power of Two](https://leetcode.com/problems/power-of-two/)
