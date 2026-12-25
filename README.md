@@ -2,13 +2,13 @@
 
 ## 📊 Progress
 
-**Total Solved: 12**
+**Total Solved: 13**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 4 |
 | Hash-Table | 3 |
-| Mathematics | 3 |
+| Mathematics | 4 |
 | Two-Pointers | 2 |
 
 ## Array
@@ -37,6 +37,9 @@
 - [Ransom Note](https://leetcode.com/problems/ransom-note/)
 
 ## Mathematics
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221903%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Largest Odd Number in String](https://leetcode.com/problems/largest-odd-number-in-string/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220507%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Perfect Number](https://leetcode.com/problems/perfect-number/)
