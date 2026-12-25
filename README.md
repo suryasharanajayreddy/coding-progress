@@ -2,14 +2,14 @@
 
 ## 📊 Progress
 
-**Total Solved: 11**
+**Total Solved: 12**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 4 |
 | Hash-Table | 3 |
 | Mathematics | 3 |
-| Two-Pointers | 1 |
+| Two-Pointers | 2 |
 
 ## Array
 
@@ -51,5 +51,8 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220344%22%2C%22topic%22%3A%22Two-Pointers%22%7D -->
 - [Reverse String](https://leetcode.com/problems/reverse-string/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220125%22%2C%22topic%22%3A%22Two-Pointers%22%7D -->
+- [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
 
 <!-- DSA-GRINDHUB:END -->
