@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 13**
+**Total Solved: 14**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 4 |
+| Array | 5 |
 | Hash-Table | 3 |
 | Mathematics | 4 |
 | Two-Pointers | 2 |
@@ -24,6 +24,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220035%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Search Insert Position](https://leetcode.com/problems/search-insert-position/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223842%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/)
 
 ## Hash-Table
 
