@@ -2,14 +2,14 @@
 
 ## 📊 Progress
 
-**Total Solved: 14**
+**Total Solved: 15**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 5 |
 | Hash-Table | 3 |
 | Mathematics | 4 |
-| Two-Pointers | 2 |
+| Two-Pointers | 3 |
 
 ## Array
 
@@ -54,6 +54,9 @@
 - [Sqrt(x)](https://leetcode.com/problems/sqrtx/)
 
 ## Two-Pointers
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220392%22%2C%22topic%22%3A%22Two-Pointers%22%7D -->
+- [Is Subsequence](https://leetcode.com/problems/is-subsequence/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220344%22%2C%22topic%22%3A%22Two-Pointers%22%7D -->
 - [Reverse String](https://leetcode.com/problems/reverse-string/)
