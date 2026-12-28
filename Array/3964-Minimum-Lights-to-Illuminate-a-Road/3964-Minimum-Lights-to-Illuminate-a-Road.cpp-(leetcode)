@@ -1,0 +1,40 @@
+class Solution {
+public:
+    int minLights(vector<int>& lights) {
+        vector<bool> on(lights.size(), false);
+        int count = 0;
+        int n = lights.size();
+        vector<int> diff(n + 1, 0);
+        for(int i = 0; i < n; i++) {
+            if(lights[i] != 0) {
+                int l = max(0, i - lights[i]);
+                int r = min(n - 1, i + lights[i]);
+                diff[l]++;
+                diff[r + 1]--;
+            }
+        }
+        int active = 0;
+        for(int i = 0; i < n; i++) {
+            active += diff[i];
+            on[i] = (active > 0);
+        }
+        for( int i = 0; i < on.size(); i++) {
+            if(i + 2 < on.size() && on[i] == false && on[i + 1] == false && on[i + 2] == false) {
+                count++;
+                on[i] = true;
+                on[i + 1] = true;
+                on[i + 2] = true;
+            }
+            else if(i + 1 < on.size() && on[i] == false && on[i + 1] == false) {
+                count++;
+                on[i] = true;
+                on[i + 1] = true;
+            }
+            else if(on[i] == false) {
+                on[i] = true;
+                count++;
+            }
+        }
+        return count;
+    }
+};
