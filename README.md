@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 22**
+**Total Solved: 23**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 9 |
+| Array | 10 |
 | Hash-Table | 4 |
 | Mathematics | 6 |
 | Two-Pointers | 3 |
@@ -21,6 +21,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220204%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Count Primes](https://leetcode.com/problems/count-primes/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220888%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Fair Candy Swap](https://leetcode.com/problems/fair-candy-swap/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220088%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
