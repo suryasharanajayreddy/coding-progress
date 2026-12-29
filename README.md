@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 21**
+**Total Solved: 22**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 8 |
+| Array | 9 |
 | Hash-Table | 4 |
 | Mathematics | 6 |
 | Two-Pointers | 3 |
@@ -24,6 +24,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220088%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221200%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Minimum Absolute Difference](https://leetcode.com/problems/minimum-absolute-difference/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222037%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Minimum Number of Moves to Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/)
