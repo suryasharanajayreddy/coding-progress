@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 26**
+**Total Solved: 27**
 
 | Topic | Solved |
 | --- | ---: |
@@ -11,6 +11,7 @@
 | Hash-Table | 4 |
 | Mathematics | 7 |
 | Two-Pointers | 4 |
+| Other | 1 |
 
 ## Array
 
@@ -99,5 +100,10 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220125%22%2C%22topic%22%3A%22Two-Pointers%22%7D -->
 - [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
+
+## Other
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%224125%22%2C%22topic%22%3A%22Other%22%7D -->
+- [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/)
 
 <!-- DSA-GRINDHUB:END -->
