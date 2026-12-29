@@ -2,13 +2,13 @@
 
 ## 📊 Progress
 
-**Total Solved: 19**
+**Total Solved: 20**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 7 |
 | Hash-Table | 4 |
-| Mathematics | 5 |
+| Mathematics | 6 |
 | Two-Pointers | 3 |
 
 ## Array
@@ -58,6 +58,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220231%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Power of Two](https://leetcode.com/problems/power-of-two/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220007%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Reverse Integer](https://leetcode.com/problems/reverse-integer/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220069%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Sqrt(x)](https://leetcode.com/problems/sqrtx/)
