@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 20**
+**Total Solved: 21**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 7 |
+| Array | 8 |
 | Hash-Table | 4 |
 | Mathematics | 6 |
 | Two-Pointers | 3 |
@@ -15,6 +15,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221961%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220217%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220204%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Count Primes](https://leetcode.com/problems/count-primes/)
