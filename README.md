@@ -2,14 +2,14 @@
 
 ## 📊 Progress
 
-**Total Solved: 24**
+**Total Solved: 25**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 10 |
 | Hash-Table | 4 |
 | Mathematics | 7 |
-| Two-Pointers | 3 |
+| Two-Pointers | 4 |
 
 ## Array
 
@@ -81,6 +81,9 @@
 - [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/)
 
 ## Two-Pointers
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223884%22%2C%22topic%22%3A%22Two-Pointers%22%7D -->
+- [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220392%22%2C%22topic%22%3A%22Two-Pointers%22%7D -->
 - [Is Subsequence](https://leetcode.com/problems/is-subsequence/)
