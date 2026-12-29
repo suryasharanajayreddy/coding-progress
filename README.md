@@ -2,13 +2,13 @@
 
 ## 📊 Progress
 
-**Total Solved: 23**
+**Total Solved: 24**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 10 |
 | Hash-Table | 4 |
-| Mathematics | 6 |
+| Mathematics | 7 |
 | Two-Pointers | 3 |
 
 ## Array
@@ -73,6 +73,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220069%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Sqrt(x)](https://leetcode.com/problems/sqrtx/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223360%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223894%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/)
