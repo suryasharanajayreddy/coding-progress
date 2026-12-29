@@ -1,0 +1,17 @@
+class Solution {
+public:
+    int countValidStrings(int n, int k) {
+        int x = 25;
+        long long val = 26;
+        int i = 1;
+        while( i < k) {
+            val = (val * 26) % (int(pow(10, 9)) + 7);
+            i++;
+        }
+        while( i < n) {
+            val = (val * 25) % (int(pow(10, 9)) + 7);
+            i++;
+        }
+        return val;
+    }
+};
