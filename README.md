@@ -2,14 +2,14 @@
 
 ## 📊 Progress
 
-**Total Solved: 42**
+**Total Solved: 43**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 18 |
 | String | 1 |
 | Hash-Table | 5 |
-| Mathematics | 11 |
+| Mathematics | 12 |
 | Two-Pointers | 4 |
 | Other | 3 |
 
@@ -104,6 +104,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221903%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Largest Odd Number in String](https://leetcode.com/problems/largest-odd-number-in-string/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221323%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Maximum 69 Number](https://leetcode.com/problems/maximum-69-number/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222427%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors/)
