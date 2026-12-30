@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 32**
+**Total Solved: 33**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 11 |
+| Array | 12 |
 | String | 1 |
 | Hash-Table | 5 |
 | Mathematics | 9 |
@@ -35,6 +35,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222037%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Minimum Number of Moves to Seat Everyone](https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222798%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Number of Employees Who Met the Target](https://leetcode.com/problems/number-of-employees-who-met-the-target/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220238%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
