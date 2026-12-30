@@ -2,14 +2,14 @@
 
 ## 📊 Progress
 
-**Total Solved: 30**
+**Total Solved: 31**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 11 |
 | String | 1 |
 | Hash-Table | 5 |
-| Mathematics | 7 |
+| Mathematics | 8 |
 | Two-Pointers | 4 |
 | Other | 2 |
 
@@ -71,6 +71,9 @@
 - [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/)
 
 ## Mathematics
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222485%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221903%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Largest Odd Number in String](https://leetcode.com/problems/largest-odd-number-in-string/)
