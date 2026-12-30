@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 41**
+**Total Solved: 42**
 
 | Topic | Solved |
 | --- | ---: |
@@ -11,7 +11,7 @@
 | Hash-Table | 5 |
 | Mathematics | 11 |
 | Two-Pointers | 4 |
-| Other | 2 |
+| Other | 3 |
 
 ## Array
 
@@ -141,6 +141,9 @@
 - [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
 
 ## Other
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%224116%22%2C%22topic%22%3A%22Other%22%7D -->
+- [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%224120%22%2C%22topic%22%3A%22Other%22%7D -->
 - [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/)
