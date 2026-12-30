@@ -1,0 +1,22 @@
+class Solution {
+public:
+    vector<string> assignUmbrella(vector<int>& rain) {
+        vector<string> s;
+        int count = 0;
+        int alicecount = 0, bobcount = 0;
+        for(int i = 0; i < rain.size(); i++) {
+            if(rain[i] == 0) s.push_back("None");
+            else {
+                if(rain.size() - 1 > i && rain[i + 1] == 1 && alicecount <= bobcount) {
+                        s.push_back("Alice");
+                        alicecount++;
+                }
+                else {
+                        s.push_back("Bob");
+                        bobcount++;
+                }
+            }
+        }
+        return s;
+    }
+};
