@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 40**
+**Total Solved: 41**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 17 |
+| Array | 18 |
 | String | 1 |
 | Hash-Table | 5 |
 | Mathematics | 11 |
@@ -26,6 +26,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220888%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Fair Candy Swap](https://leetcode.com/problems/fair-candy-swap/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222951%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Find the Peaks](https://leetcode.com/problems/find-the-peaks/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221431%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/)
