@@ -1,0 +1,11 @@
+class Solution {
+public:
+    int maximumWealth(vector<vector<int>>& accounts) {
+        int wealth = 0, sum;
+        for( auto x : accounts) {
+            sum = accumulate( x.begin(), x.end(), 0);
+            if(sum > wealth) wealth = sum;
+        }
+        return wealth;
+    }
+};
