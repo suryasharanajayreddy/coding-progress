@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 36**
+**Total Solved: 37**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 14 |
+| Array | 15 |
 | String | 1 |
 | Hash-Table | 5 |
 | Mathematics | 10 |
@@ -44,6 +44,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222798%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Number of Employees Who Met the Target](https://leetcode.com/problems/number-of-employees-who-met-the-target/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221512%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220238%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
