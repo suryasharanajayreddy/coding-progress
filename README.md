@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 38**
+**Total Solved: 39**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 16 |
+| Array | 17 |
 | String | 1 |
 | Hash-Table | 5 |
 | Mathematics | 10 |
@@ -53,6 +53,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221672%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221480%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220035%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Search Insert Position](https://leetcode.com/problems/search-insert-position/)
