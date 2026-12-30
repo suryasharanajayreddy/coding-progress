@@ -2,14 +2,14 @@
 
 ## 📊 Progress
 
-**Total Solved: 33**
+**Total Solved: 34**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 12 |
 | String | 1 |
 | Hash-Table | 5 |
-| Mathematics | 9 |
+| Mathematics | 10 |
 | Two-Pointers | 4 |
 | Other | 2 |
 
@@ -74,6 +74,9 @@
 - [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/)
 
 ## Mathematics
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222469%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222485%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/)
