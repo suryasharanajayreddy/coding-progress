@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 37**
+**Total Solved: 38**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 15 |
+| Array | 16 |
 | String | 1 |
 | Hash-Table | 5 |
 | Mathematics | 10 |
@@ -50,6 +50,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220238%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221672%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220035%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Search Insert Position](https://leetcode.com/problems/search-insert-position/)
