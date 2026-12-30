@@ -2,13 +2,13 @@
 
 ## 📊 Progress
 
-**Total Solved: 28**
+**Total Solved: 29**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 10 |
 | String | 1 |
-| Hash-Table | 4 |
+| Hash-Table | 5 |
 | Mathematics | 7 |
 | Two-Pointers | 4 |
 | Other | 2 |
@@ -51,6 +51,9 @@
 - [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/)
 
 ## Hash-Table
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223120%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
+- [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220387%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/)
