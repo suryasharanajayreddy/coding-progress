@@ -2,13 +2,13 @@
 
 ## 📊 Progress
 
-**Total Solved: 50**
+**Total Solved: 51**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 24 |
 | String | 2 |
-| Hash-Table | 5 |
+| Hash-Table | 6 |
 | Mathematics | 12 |
 | Two-Pointers | 4 |
 | Other | 3 |
@@ -96,6 +96,9 @@
 - [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/)
 
 ## Hash-Table
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222068%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
+- [Check Whether Two Strings are Almost Equivalent](https://leetcode.com/problems/check-whether-two-strings-are-almost-equivalent/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223120%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i/)
