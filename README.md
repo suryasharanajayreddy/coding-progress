@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 46**
+**Total Solved: 47**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 20 |
+| Array | 21 |
 | String | 2 |
 | Hash-Table | 5 |
 | Mathematics | 12 |
@@ -68,6 +68,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220035%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Search Insert Position](https://leetcode.com/problems/search-insert-position/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222057%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Smallest Index With Equal Value](https://leetcode.com/problems/smallest-index-with-equal-value/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221636%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Sort Array by Increasing Frequency](https://leetcode.com/problems/sort-array-by-increasing-frequency/)
