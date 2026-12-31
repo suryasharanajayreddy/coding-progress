@@ -2,12 +2,12 @@
 
 ## 📊 Progress
 
-**Total Solved: 45**
+**Total Solved: 46**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 20 |
-| String | 1 |
+| String | 2 |
 | Hash-Table | 5 |
 | Mathematics | 12 |
 | Two-Pointers | 4 |
@@ -76,6 +76,9 @@
 - [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/)
 
 ## String
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222124%22%2C%22topic%22%3A%22String%22%7D -->
+- [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%224126%22%2C%22topic%22%3A%22String%22%7D -->
 - [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/)
