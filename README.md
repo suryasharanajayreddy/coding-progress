@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 47**
+**Total Solved: 48**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 21 |
+| Array | 22 |
 | String | 2 |
 | Hash-Table | 5 |
 | Mathematics | 12 |
@@ -35,6 +35,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222053%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222341%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Maximum Number of Pairs in Array](https://leetcode.com/problems/maximum-number-of-pairs-in-array/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222114%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/)
