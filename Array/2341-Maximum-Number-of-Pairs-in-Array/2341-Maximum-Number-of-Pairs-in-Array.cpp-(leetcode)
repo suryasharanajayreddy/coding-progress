@@ -1,0 +1,15 @@
+class Solution {
+public:
+    vector<int> numberOfPairs(vector<int>& nums) {
+        unordered_map<int, int> a;
+        for(int  i = 0; i < nums.size(); i++) {
+            a[nums[i]]++;
+        }
+        int pairs = 0, left = 0;
+        for(auto x : a) {
+            pairs += x.second / 2;
+            left += x.second % 2;
+        }
+        return {pairs, left};
+    }
+};
