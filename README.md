@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 53**
+**Total Solved: 54**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 25 |
+| Array | 26 |
 | String | 3 |
 | Hash-Table | 6 |
 | Mathematics | 12 |
@@ -14,6 +14,9 @@
 | Other | 3 |
 
 ## Array
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220561%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Array Partition](https://leetcode.com/problems/array-partition/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221961%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/)
