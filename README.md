@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 51**
+**Total Solved: 52**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 24 |
+| Array | 25 |
 | String | 2 |
 | Hash-Table | 6 |
 | Mathematics | 12 |
@@ -86,6 +86,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%223842%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220946%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Validate Stack Sequences](https://leetcode.com/problems/validate-stack-sequences/)
 
 ## String
 
