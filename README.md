@@ -2,11 +2,11 @@
 
 ## 📊 Progress
 
-**Total Solved: 43**
+**Total Solved: 44**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 18 |
+| Array | 19 |
 | String | 1 |
 | Hash-Table | 5 |
 | Mathematics | 12 |
@@ -32,6 +32,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221431%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222053%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222114%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Maximum Number of Words Found in Sentences](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/)
