@@ -1,0 +1,15 @@
+class Solution {
+public:
+    bool rotateString(string s, string goal) {
+        string st;
+        int count = 0;
+        while(count <= s.size()) {
+            st = s[0];
+            s.erase(0, 1);
+            s += st;
+            count++;
+            if(s == goal) return true;
+        }
+        return false;
+    }
+};
