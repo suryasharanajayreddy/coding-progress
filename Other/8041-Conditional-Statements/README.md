@@ -187,27 +187,11 @@ else if (n == 9) cout << "nine";
 else cout << "Greater than 9";
 return 0;
 
-string-literal
-
-Type: const char[6]
-Size: 6 bytes
-
 Line: 50 Col: 1
 
 Test against custom input
 
-CongratulationsYou solved this challenge. Would you like to challenge your friends?
-
-Next Challenge
-
-Compiler Message
-Success
-
-Input (stdin)
-5
-
-Expected Output
-five
+Loading testcase ...
 
 ## Problem Link
 
