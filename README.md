@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 61**
+**Total Solved: 62**
 
 | Topic | Solved |
 | --- | ---: |
@@ -11,7 +11,7 @@
 | Hash-Table | 6 |
 | Mathematics | 12 |
 | Two-Pointers | 4 |
-| Other | 9 |
+| Other | 10 |
 
 ## Array
 
@@ -201,6 +201,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22hackerrank%22%2C%22problemIdentifier%22%3A%228042%22%2C%22topic%22%3A%22Other%22%7D -->
 - [For Loop](https://www.hackerrank.com/challenges/c-tutorial-for-loop/problem)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22hackerrank%22%2C%22problemIdentifier%22%3A%228043%22%2C%22topic%22%3A%22Other%22%7D -->
+- [Functions](https://www.hackerrank.com/challenges/c-tutorial-functions/problem)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22hackerrank%22%2C%22problemIdentifier%22%3A%2212103%22%2C%22topic%22%3A%22Other%22%7D -->
 - [Input and Output](https://www.hackerrank.com/challenges/cpp-input-and-output/problem)
