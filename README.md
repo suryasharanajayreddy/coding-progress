@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 58**
+**Total Solved: 59**
 
 | Topic | Solved |
 | --- | ---: |
@@ -11,7 +11,7 @@
 | Hash-Table | 6 |
 | Mathematics | 12 |
 | Two-Pointers | 4 |
-| Other | 6 |
+| Other | 7 |
 
 ## Array
 
@@ -186,6 +186,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%224116%22%2C%22topic%22%3A%22Other%22%7D -->
 - [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22hackerrank%22%2C%22problemIdentifier%22%3A%228039%22%2C%22topic%22%3A%22Other%22%7D -->
+- [Basic Data Types](https://www.hackerrank.com/challenges/c-tutorial-basic-data-types/problem)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%224120%22%2C%22topic%22%3A%22Other%22%7D -->
 - [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/)
