@@ -150,24 +150,7 @@ Line: 28 Col: 1
 
 Test against custom input
 
-CongratulationsYou solved this challenge. Would you like to challenge your friends?
-
-Next Challenge
-
-Compiler Message
-Success
-
-Input (stdin)
-3
-
-4
-
-6
-
-5
-
-Expected Output
-6
+Loading testcase ...
 
 ## Problem Link
 
