@@ -123,7 +123,22 @@ Line: 17 Col: 1
 
 Test against custom input
 
-Loading testcase ...
+CongratulationsYou solved this challenge. Would you like to challenge your friends?
+
+Next Challenge
+
+Compiler Message
+Success
+
+Input (stdin)
+4
+
+5
+
+Expected Output
+9
+
+1
 
 ## Problem Link
 
