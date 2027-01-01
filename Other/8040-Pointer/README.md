@@ -123,15 +123,7 @@ Line: 17 Col: 1
 
 Test against custom input
 
-CongratulationsYou solved this challenge. Would you like to challenge your friends?
-
-Next Challenge
-
-Compiler Message
-Success
-
-Hidden Test Case
-Unlock this testcase for 5 hackos.
+Loading testcase ...
 
 ## Problem Link
 
