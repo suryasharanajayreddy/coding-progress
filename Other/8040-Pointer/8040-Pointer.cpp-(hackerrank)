@@ -1,0 +1,16 @@
+#include <cmath>
+#include <cstdio>
+#include <vector>
+#include <iostream>
+#include <algorithm>
+using namespace std;
+
+void math( int a, int b) {
+    cout << a + b << endl << abs( a - b);
+}
+int main() {
+    int a, b;
+    cin >> a >> b;
+    math( a, b);
+    return 0;
+}
