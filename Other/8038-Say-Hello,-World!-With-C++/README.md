@@ -76,7 +76,17 @@ Line: 8 Col: 2
 
 Test against custom input
 
-Loading testcase ...
+CongratulationsYou solved this challenge. Would you like to challenge your friends?
+
+Next Challenge
+
+Compiler Message
+Success
+
+Input (stdin)
+
+Expected Output
+Hello, World!
 
 ## Problem Link
 
