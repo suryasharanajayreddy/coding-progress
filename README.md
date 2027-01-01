@@ -2,12 +2,12 @@
 
 ## 📊 Progress
 
-**Total Solved: 54**
+**Total Solved: 55**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 26 |
-| String | 3 |
+| String | 4 |
 | Hash-Table | 6 |
 | Mathematics | 12 |
 | Two-Pointers | 4 |
@@ -103,6 +103,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%222390%22%2C%22topic%22%3A%22String%22%7D -->
 - [Removing Stars From a String](https://leetcode.com/problems/removing-stars-from-a-string/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220796%22%2C%22topic%22%3A%22String%22%7D -->
+- [Rotate String](https://leetcode.com/problems/rotate-string/)
 
 ## Hash-Table
 
