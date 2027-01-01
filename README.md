@@ -2,13 +2,13 @@
 
 ## 📊 Progress
 
-**Total Solved: 64**
+**Total Solved: 65**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 27 |
 | String | 4 |
-| Hash-Table | 6 |
+| Hash-Table | 7 |
 | Mathematics | 12 |
 | Two-Pointers | 4 |
 | Other | 11 |
@@ -129,6 +129,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220451%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220242%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
+- [Valid Anagram](https://leetcode.com/problems/valid-anagram/)
 
 ## Mathematics
 
