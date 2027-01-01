@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 55**
+**Total Solved: 56**
 
 | Topic | Solved |
 | --- | ---: |
@@ -11,7 +11,7 @@
 | Hash-Table | 6 |
 | Mathematics | 12 |
 | Two-Pointers | 4 |
-| Other | 3 |
+| Other | 4 |
 
 ## Array
 
@@ -180,6 +180,9 @@
 - [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
 
 ## Other
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22hackerrank%22%2C%22problemIdentifier%22%3A%2256962%22%2C%22topic%22%3A%22Other%22%7D -->
+- ["Hello World!" in C](https://www.hackerrank.com/challenges/hello-world-c/problem)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%224116%22%2C%22topic%22%3A%22Other%22%7D -->
 - [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/)
