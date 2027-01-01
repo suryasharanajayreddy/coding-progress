@@ -103,7 +103,18 @@ Line: 11 Col: 1
 
 Test against custom input
 
-Loading testcase ...
+CongratulationsYou solved this challenge. Would you like to challenge your friends?
+
+Next Challenge
+
+Compiler Message
+Success
+
+Input (stdin)
+1 2 7
+
+Expected Output
+10
 
 ## Problem Link
 
