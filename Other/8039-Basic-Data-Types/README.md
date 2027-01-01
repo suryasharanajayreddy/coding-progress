@@ -170,26 +170,7 @@ Line: 25 Col: 1
 
 Test against custom input
 
-CongratulationsYou solved this challenge. Would you like to challenge your friends?
-
-Next Challenge
-
-Compiler Message
-Success
-
-Input (stdin)
-3 12345678912345 a 334.23 14049.30493
-
-Expected Output
-3
-
-12345678912345
-
-a
-
-334.230
-
-14049.304930000
+Loading testcase ...
 
 ## Problem Link
 
