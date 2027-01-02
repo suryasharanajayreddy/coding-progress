@@ -2,13 +2,13 @@
 
 ## 📊 Progress
 
-**Total Solved: 65**
+**Total Solved: 66**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 27 |
 | String | 4 |
-| Hash-Table | 7 |
+| Hash-Table | 8 |
 | Mathematics | 12 |
 | Two-Pointers | 4 |
 | Other | 11 |
@@ -126,6 +126,9 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220383%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Ransom Note](https://leetcode.com/problems/ransom-note/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221796%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
+- [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220451%22%2C%22topic%22%3A%22Hash-Table%22%7D -->
 - [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/)
